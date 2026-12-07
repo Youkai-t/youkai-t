@@ -4,8 +4,8 @@
 
 ## 项目
 
-- [纵目迷宫](https://github.com/Youkai-t/sanxingdui) — 三星堆风格肉鸽动作游戏，4 章 20 层，约 143 件道具。
-- [展厅设计](https://github.com/Youkai-t/zhanting) — 100–200 ㎡ 展厅设计概念、视觉渲染与文创产品规划。
+- [纵目迷宫](https://github.com/Youkai-t/zongmu-maze) — 三星堆风格肉鸽动作游戏，4 章 20 层，约 143 件道具。
+- [展厅设计](https://github.com/Youkai-t/exhibition-hall) — 100–200 ㎡ 展厅设计概念、视觉渲染与文创产品规划。
 
 ## 工具
 
